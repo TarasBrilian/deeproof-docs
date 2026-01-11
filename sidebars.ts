@@ -12,6 +12,18 @@ const sidebars: SidebarsConfig = {
   // Manually defined sidebar for better control
   docsSidebar: [
     'index', // Introduction
+    {
+      type: 'category',
+      label: 'Deeproof Protocol',
+      items: [
+        'protocol/problem',
+        'protocol/solution',
+        'protocol/mechanism',
+        'protocol/features',
+        'protocol/philosophy',
+      ],
+      collapsed: true,
+    },
     'use-cases',
     'features',
     'user-flow',
@@ -26,6 +38,7 @@ const sidebars: SidebarsConfig = {
       ],
       collapsed: false,
     },
+    'protocol/roadmap',
     'smart-contracts',
     'glossary',
   ],
